@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy New Year 2027 — For Anjali ❤️</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+</head>
+<body class="relative min-h-screen flex flex-col justify-between select-none">
+
+  <!-- Soft Floating Bokeh Background -->
+  <div id="bokeh-layer" class="fixed inset-0 pointer-events-none overflow-hidden z-0" aria-hidden="true"></div>
+
+  <!-- Rotating Symmetrical Rangoli / Mandala -->
+  <div class="fixed top-1/2 left-1/2 w-[115vw] h-[115vw] max-w-[780px] max-h-[780px] pointer-events-none z-0 opacity-25 animate-mandala" aria-hidden="true">
+    <svg id="mandala-svg" viewBox="0 0 400 400" class="w-full h-full"></svg>
+  </div>
+
+  <!-- Interactive Fireworks Canvas -->
+  <canvas id="fireworks-canvas" class="fixed inset-0 w-full h-full z-10 cursor-crosshair"></canvas>
+
+  <!-- Shower Layer (Rose Petals, Marigold Petals & Hearts) -->
+  <div id="petal-layer" class="fixed inset-0 pointer-events-none overflow-hidden z-40" aria-hidden="true"></div>
+
+  <!-- Top Swaying Marigold Toran -->
+  <header class="fixed top-0 left-0 right-0 z-30 pointer-events-none overflow-hidden">
+    <div id="toran-container" class="w-full flex justify-around items-start px-1 -mt-1"></div>
+  </header>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="hidden fixed top-16 left-1/2 -translate-x-1/2 z-50 px-5 py-2.5 rounded-full bg-gradient-to-r from-rose-500 via-pink-500 to-amber-500 text-white text-xs sm:text-sm font-semibold shadow-[0_0_25px_rgba(255,77,109,0.65)] border border-amber-200/70 whitespace-nowrap flex items-center gap-2">
+    <span>❤️</span>
+    <span id="toast-text">Sending you a million hugs & love, Anjali!</span>
+  </div>
+
+  <!-- Main Step-by-Step Cute Greeting Card -->
+  <main class="relative z-20 flex-1 flex items-center justify-center px-4 pt-24 pb-28 pointer-events-none">
+    <div class="glass-card pointer-events-auto w-full max-w-2xl rounded-3xl p-6 sm:p-9 text-center animate-float">
+
+      <!-- Cute Emoji Step Progress Bar -->
+      <nav aria-label="Surprise steps" class="mb-5">
+        <div class="flex items-center justify-center gap-2 sm:gap-3">
+          <button type="button" class="step-dot w-9 h-9 sm:w-10 sm:h-10 rounded-full border border-rose-300/40 bg-black/30 text-base sm:text-lg flex items-center justify-center cursor-pointer" aria-label="Step 1: Welcome" title="Welcome">🎀</button>
+          <span class="h-0.5 w-3 sm:w-6 bg-rose-300/35 rounded-full"></span>
+          <button type="button" class="step-dot w-9 h-9 sm:w-10 sm:h-10 rounded-full border border-rose-300/40 bg-black/30 text-base sm:text-lg flex items-center justify-center cursor-pointer" aria-label="Step 2: Countdown" title="Countdown">⏳</button>
+          <span class="h-0.5 w-3 sm:w-6 bg-rose-300/35 rounded-full"></span>
+          <button type="button" class="step-dot w-9 h-9 sm:w-10 sm:h-10 rounded-full border border-rose-300/40 bg-black/30 text-base sm:text-lg flex items-center justify-center cursor-pointer" aria-label="Step 3: Why You" title="Why You">💝</button>
+          <span class="h-0.5 w-3 sm:w-6 bg-rose-300/35 rounded-full"></span>
+          <button type="button" class="step-dot w-9 h-9 sm:w-10 sm:h-10 rounded-full border border-rose-300/40 bg-black/30 text-base sm:text-lg flex items-center justify-center cursor-pointer" aria-label="Step 4: Letter" title="Love Letter">💌</button>
+          <span class="h-0.5 w-3 sm:w-6 bg-rose-300/35 rounded-full"></span>
+          <button type="button" class="step-dot w-9 h-9 sm:w-10 sm:h-10 rounded-full border border-rose-300/40 bg-black/30 text-base sm:text-lg flex items-center justify-center cursor-pointer" aria-label="Step 5: Celebrate" title="Celebrate">🎆</button>
+        </div>
+        <p id="step-caption" class="mt-2 text-[11px] sm:text-xs uppercase tracking-[0.18em] text-amber-200/85 font-medium">
+          🎀 Step 1 of 5 • Welcome
+        </p>
+      </nav>
+
+      <!-- STEP 1: Cute Welcome -->
+      <section class="step-panel">
+        <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-rose-500/20 border border-rose-300/45 text-amber-100 text-xs sm:text-sm font-medium tracking-wide mb-3 shadow-[0_0_18px_rgba(255,117,143,0.28)]">
+          <span id="badge-text">🎀 For My Cutest Anjali 💕 • 2027</span>
+        </div>
+
+        <div class="text-4xl sm:text-5xl my-1">
+          <span class="animate-cute">🧸</span>
+          <span class="animate-cute" style="animation-delay:0.2s">✨</span>
+          <span class="animate-cute" style="animation-delay:0.4s">💖</span>
+        </div>
+
+        <h1 class="font-script text-5xl sm:text-7xl leading-tight text-rose-gold-shimmer drop-shadow-md py-1">
+          Happy New Year 2027
+        </h1>
+
+        <p id="hero-subtitle" class="mt-2 text-sm sm:text-base text-rose-100/90 max-w-lg mx-auto leading-relaxed">
+          Hey cutiee, from <span class="text-amber-300 font-semibold">Rahul</span> to <span class="text-pink-300 font-semibold">Anjali</span> 🥰 — I made a tiny magical surprise just for you! Ready to open it step by step? 💖
+        </p>
+
+        <div class="mt-7 flex items-center justify-center">
+          <button type="button" data-step-next
+            class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full font-semibold text-sm sm:text-base text-white bg-gradient-to-r from-rose-500 via-pink-500 to-amber-500 hover:brightness-110 active:scale-95 transition-all shadow-[0_0_24px_rgba(255,77,109,0.55)] cursor-pointer">
+            <span>Start Surprise</span>
+            <span>👉</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- STEP 2: Live Countdown -->
+      <section class="step-panel hidden">
+        <div class="text-4xl sm:text-5xl mb-2 animate-cute">🕰️💫</div>
+        <h2 class="font-script text-4xl sm:text-6xl text-rose-gold-shimmer leading-tight">
+          Counting Down To Us
+        </h2>
+        <p class="mt-1 text-xs sm:text-sm text-rose-100/85">
+          Every single second with you feels like pure magic 🥹✨
+        </p>
+
+        <div id="countdown-wrapper" class="mt-6">
+          <div class="grid grid-cols-4 gap-2 sm:gap-4 max-w-md mx-auto">
+            <div class="rounded-2xl bg-black/35 border border-rose-300/25 py-3 px-1 shadow-inner">
+              <div class="text-sm mb-0.5">📅</div>
+              <div id="cd-days" class="text-xl sm:text-3xl font-bold text-amber-300 tabular-nums">00</div>
+              <div class="text-[10px] sm:text-xs uppercase tracking-wider text-rose-100/75">Days</div>
+            </div>
+            <div class="rounded-2xl bg-black/35 border border-rose-300/25 py-3 px-1 shadow-inner">
+              <div class="text-sm mb-0.5">⏰</div>
+              <div id="cd-hours" class="text-xl sm:text-3xl font-bold text-amber-300 tabular-nums">00</div>
+              <div class="text-[10px] sm:text-xs uppercase tracking-wider text-rose-100/75">Hours</div>
+            </div>
+            <div class="rounded-2xl bg-black/35 border border-rose-300/25 py-3 px-1 shadow-inner">
+              <div class="text-sm mb-0.5">⌛</div>
+              <div id="cd-mins" class="text-xl sm:text-3xl font-bold text-amber-300 tabular-nums">00</div>
+              <div class="text-[10px] sm:text-xs uppercase tracking-wider text-rose-100/75">Mins</div>
+            </div>
+            <div class="rounded-2xl bg-black/35 border border-rose-300/25 py-3 px-1 shadow-inner">
+              <div class="text-sm mb-0.5">💓</div>
+              <div id="cd-secs" class="text-xl sm:text-3xl font-bold text-amber-300 tabular-nums">00</div>
+              <div class="text-[10px] sm:text-xs uppercase tracking-wider text-rose-100/75">Secs</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- New Year Reached Message (hidden until Jan 1, 2027) -->
+        <div id="new-year-reached" class="hidden mt-6 py-3 px-4 rounded-2xl bg-rose-500/20 border border-amber-300/40 text-amber-200 text-base sm:text-lg font-semibold animate-pulse">
+          🎉 Happy New Year, <span id="reached-name">Anjali</span>! Cheers to Us in 2027! ❤️🥂
+        </div>
+
+        <div class="mt-7 flex items-center justify-center gap-3">
+          <button type="button" data-step-prev
+            class="px-5 py-2.5 rounded-full text-sm font-medium text-rose-100 border border-rose-300/35 bg-white/5 hover:bg-white/15 active:scale-95 transition-all cursor-pointer">
+            👈 Back
+          </button>
+          <button type="button" data-step-next
+            class="inline-flex items-center gap-2 px-6 py-3 rounded-full font-semibold text-sm sm:text-base text-white bg-gradient-to-r from-rose-500 via-pink-500 to-amber-500 hover:brightness-110 active:scale-95 transition-all shadow-[0_0_22px_rgba(255,77,109,0.5)] cursor-pointer">
+            <span>Next: Cute Reasons</span>
+            <span>💝</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- STEP 3: 3 Cute Reasons -->
+      <section class="step-panel hidden">
+        <div class="text-4xl sm:text-5xl mb-1 animate-cute">🥺💗</div>
+        <h2 class="font-script text-4xl sm:text-6xl text-rose-gold-shimmer leading-tight">
+          Little Things I Adore
+        </h2>
+        <p class="mt-1 text-xs sm:text-sm text-rose-100/80">
+          Tap each cute card for a sweet message 🥰👇
+        </p>
+
+        <div class="mt-5 grid grid-cols-1 sm:grid-cols-3 gap-3 text-left">
+          <button type="button" class="reason-card rounded-2xl p-4 bg-black/35 border border-rose-300/30 hover:border-amber-300/70 hover:bg-rose-500/15 transition-all cursor-pointer">
+            <div class="text-2xl mb-1.5">😊✨</div>
+            <div class="font-semibold text-amber-200 text-sm">Your Smile</div>
+            <p class="text-xs text-rose-100/80 mt-1 leading-relaxed">
+              Lights up my darkest days like a thousand glowing diyas 🪔💛
+            </p>
+          </button>
+
+          <button type="button" class="reason-card rounded-2xl p-4 bg-black/35 border border-rose-300/30 hover:border-amber-300/70 hover:bg-rose-500/15 transition-all cursor-pointer">
+            <div class="text-2xl mb-1.5">🤗🧸</div>
+            <div class="font-semibold text-amber-200 text-sm">Your Warmth</div>
+            <p class="text-xs text-rose-100/80 mt-1 leading-relaxed">
+              Home isn’t a place — it’s being right next to you 🏡💖
+            </p>
+          </button>
+
+          <button type="button" class="reason-card rounded-2xl p-4 bg-black/35 border border-rose-300/30 hover:border-amber-300/70 hover:bg-rose-500/15 transition-all cursor-pointer">
+            <div class="text-2xl mb-1.5">🌈🫶</div>
+            <div class="font-semibold text-amber-200 text-sm">Our Chaos</div>
+            <p class="text-xs text-rose-100/80 mt-1 leading-relaxed">
+              Every silly laugh &amp; tiny memory with you is my favorite 🎀💫
+            </p>
+          </button>
+        </div>
+
+        <div class="mt-7 flex items-center justify-center gap-3">
+          <button type="button" data-step-prev
+            class="px-5 py-2.5 rounded-full text-sm font-medium text-rose-100 border border-rose-300/35 bg-white/5 hover:bg-white/15 active:scale-95 transition-all cursor-pointer">
+            👈 Back
+          </button>
+          <button type="button" data-step-next
+            class="inline-flex items-center gap-2 px-6 py-3 rounded-full font-semibold text-sm sm:text-base text-white bg-gradient-to-r from-rose-500 via-pink-500 to-amber-500 hover:brightness-110 active:scale-95 transition-all shadow-[0_0_22px_rgba(255,77,109,0.5)] cursor-pointer">
+            <span>Next: Secret Note</span>
+            <span>💌</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- STEP 4: Sweet Love Letter -->
+      <section class="step-panel hidden">
+        <div class="text-4xl sm:text-5xl mb-1 animate-cute">💌🌹</div>
+        <h2 class="font-script text-4xl sm:text-6xl text-rose-gold-shimmer leading-tight">
+          A Letter For You
+        </h2>
+
+        <div class="mt-4 rounded-2xl bg-black/35 border border-rose-300/30 p-4 sm:p-5 text-sm sm:text-base text-rose-100/95 leading-relaxed italic shadow-inner">
+          “Meri jaan, 2027 mein bhi bas tumhara haath thaam kar har sapna jeena hai... aur tumhe hamesha muskurate hue dekhna hai.” 🥺❤️✨
+        </div>
+
+        <div class="mt-5">
+          <button id="btn-open-heart" type="button"
+            class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full font-semibold text-sm sm:text-base text-slate-950 bg-gradient-to-r from-amber-300 via-pink-300 to-rose-300 hover:brightness-110 active:scale-95 transition-all shadow-[0_0_20px_rgba(255,195,210,0.45)] cursor-pointer">
+            <span>📖</span>
+            <span>Open &amp; Edit Full Letter</span>
+            <span>💕</span>
+          </button>
+        </div>
+
+        <div class="mt-6 flex items-center justify-center gap-3">
+          <button type="button" data-step-prev
+            class="px-5 py-2.5 rounded-full text-sm font-medium text-rose-100 border border-rose-300/35 bg-white/5 hover:bg-white/15 active:scale-95 transition-all cursor-pointer">
+            👈 Back
+          </button>
+          <button type="button" data-step-next
+            class="inline-flex items-center gap-2 px-6 py-3 rounded-full font-semibold text-sm sm:text-base text-white bg-gradient-to-r from-rose-500 via-pink-500 to-amber-500 hover:brightness-110 active:scale-95 transition-all shadow-[0_0_22px_rgba(255,77,109,0.5)] cursor-pointer">
+            <span>Final Surprise</span>
+            <span>🎆</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- STEP 5: Grand Finale Celebration -->
+      <section class="step-panel hidden">
+        <div class="text-4xl sm:text-5xl mb-1">
+          <span class="animate-cute">🎉</span>
+          <span class="animate-cute" style="animation-delay:0.15s">🥂</span>
+          <span class="animate-cute" style="animation-delay:0.3s">🎆</span>
+        </div>
+
+        <h2 class="font-script text-5xl sm:text-6xl text-rose-gold-shimmer leading-tight py-1">
+          Yay! Happy 2027!
+        </h2>
+
+        <p class="mt-2 text-sm sm:text-base text-rose-100/90 max-w-md mx-auto leading-relaxed">
+          Sending you a million hugs, kisses &amp; endless sparkles, <span id="finale-name" class="text-pink-300 font-semibold">Anjali</span>! 💋💖✨
+        </p>
+
+        <div class="mt-6 flex flex-col sm:flex-row flex-wrap items-center justify-center gap-3">
+          <button id="btn-shower-flowers" type="button"
+            class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full font-semibold text-sm sm:text-base text-slate-950 bg-gradient-to-r from-amber-300 via-yellow-400 to-orange-400 hover:brightness-110 active:scale-95 transition-all shadow-[0_0_22px_rgba(255,183,3,0.45)] cursor-pointer">
+            <span>🌸</span>
+            <span>Shower Flowers</span>
+          </button>
+
+          <button id="btn-launch-fireworks" type="button"
+            class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-3 rounded-full font-semibold text-sm sm:text-base text-amber-200 border border-amber-300/50 bg-fuchsia-950/60 hover:bg-fuchsia-900/80 active:scale-95 transition-all cursor-pointer">
+            <span>🎆</span>
+            <span>More Fireworks</span>
+          </button>
+
+          <button id="btn-open-heart-finale" type="button"
+            class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-3 rounded-full font-semibold text-sm sm:text-base text-white bg-gradient-to-r from-rose-500 via-pink-500 to-amber-500 hover:brightness-110 active:scale-95 transition-all shadow-[0_0_20px_rgba(255,77,109,0.45)] cursor-pointer">
+            <span>💌</span>
+            <span>Read Letter</span>
+          </button>
+        </div>
+
+        <div class="mt-6">
+          <button type="button" data-step-goto="0"
+            class="px-4 py-2 rounded-full text-xs sm:text-sm text-rose-100/85 hover:text-amber-200 hover:bg-white/10 transition-colors cursor-pointer">
+            ↺ Replay From Step 1 🎀
+          </button>
+        </div>
+      </section>
+
+      <p class="mt-5 text-[11px] sm:text-xs text-rose-100/65">
+        Tap anywhere on the night sky for heart-shaped &amp; golden fireworks ✨💖
+      </p>
+    </div>
+  </main>
+
+  <!-- Bottom Row of Flickering Glowing Diyas -->
+  <footer class="fixed bottom-0 left-0 right-0 z-20 pointer-events-none flex justify-around items-end px-2 pb-1.5 bg-gradient-to-t from-black/70 via-black/25 to-transparent h-20">
+    <div id="diyas-container" class="w-full max-w-4xl mx-auto flex justify-around items-end"></div>
+  </footer>
+
+  <!-- Romantic Love Letter Modal -->
+  <div id="letter-modal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/75 backdrop-blur-sm">
+    <div class="glass-card modal-panel relative w-full max-w-md rounded-3xl p-6 sm:p-7 text-left border border-rose-300/50 overflow-hidden">
+      <button id="btn-close-modal" type="button" aria-label="Close modal"
+        class="absolute top-4 right-4 w-8 h-8 rounded-full flex items-center justify-center text-amber-200 hover:bg-white/15 transition-colors cursor-pointer text-lg">
+        ✕
+      </button>
+
+      <h2 class="text-xl sm:text-2xl font-bold text-amber-300 flex items-center gap-2 pr-8">
+        <span id="modal-title">💌 A Letter for Anjali</span>
+      </h2>
+      <p class="text-xs sm:text-sm text-rose-100/80 mt-1">
+        Personalize the names or wish below, then copy to share on WhatsApp or Instagram.
+      </p>
+
+      <div class="mt-5 space-y-3.5">
+        <div class="grid grid-cols-2 gap-3">
+          <div>
+            <label for="input-to" class="block text-[11px] uppercase tracking-wider text-rose-200 mb-1">To</label>
+            <input id="input-to" type="text" value="Anjali" placeholder="Anjali"
+              class="w-full px-3.5 py-2 rounded-xl bg-black/40 border border-rose-300/35 text-amber-50 placeholder-amber-200/40 focus:outline-none focus:border-amber-300 text-sm" />
+          </div>
+          <div>
+            <label for="input-from" class="block text-[11px] uppercase tracking-wider text-rose-200 mb-1">From</label>
+            <input id="input-from" type="text" value="Rahul" placeholder="Rahul"
+              class="w-full px-3.5 py-2 rounded-xl bg-black/40 border border-rose-300/35 text-amber-50 placeholder-amber-200/40 focus:outline-none focus:border-amber-300 text-sm" />
+          </div>
+        </div>
+
+        <div>
+          <label for="input-message" class="block text-[11px] uppercase tracking-wider text-rose-200 mb-1">Your Love Letter / Wish</label>
+          <textarea id="input-message" rows="6"
+            class="w-full px-4 py-2.5 rounded-xl bg-black/40 border border-rose-300/35 text-amber-50 placeholder-amber-200/40 focus:outline-none focus:border-amber-300 resize-none text-sm leading-relaxed">Meri jaan, pichle saal ki sabse khoobsurat baat tum thi. Har muskaan, har pal, aur tumhare saath bitaaya har din meri zindagi ka sabse pyaara tohfa hai.
+
+Is naye saal 2027 mein bas yahi dua hai ki humara pyaar aur gehra ho, humare saare sapne poore hon, aur tumhara chehra hamesha diyon ki tarah chamakta rahe. Happy New Year, Anjali! ✨❤️</textarea>
+        </div>
+      </div>
+
+      <div class="mt-6 flex items-center justify-end gap-3">
+        <button id="btn-cancel-modal" type="button"
+          class="px-4 py-2 rounded-full text-sm text-rose-100 hover:bg-white/10 transition-colors cursor-pointer">
+          Close
+        </button>
+        <button id="btn-copy-wish" type="button"
+          class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full font-semibold text-sm text-slate-950 bg-gradient-to-r from-amber-300 via-pink-300 to-rose-400 hover:brightness-110 active:scale-95 transition-all cursor-pointer">
+          <span id="copy-icon">📋</span>
+          <span id="copy-label">Copy Wish</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/config.js" defer></script>
+  <script src="js/decorations.js" defer></script>
+  <script src="js/fireworks.js" defer></script>
+  <script src="js/effects.js" defer></script>
+  <script src="js/countdown.js" defer></script>
+  <script src="js/modal.js" defer></script>
+  <script src="js/steps.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>

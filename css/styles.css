@@ -1,0 +1,70 @@
+/* ===================================================
+   Base Theme, Typography & Card Styles
+=================================================== */
+
+:root {
+  --marigold: #ff9f1c;
+  --gold: #ffd166;
+  --rose-gold: #ffb3c6;
+  --rose: #ff4d6d;
+  --magenta: #d81b60;
+}
+
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  min-height: 100%;
+  overflow-x: hidden;
+  font-family: 'Poppins', system-ui, -apple-system, sans-serif;
+  color: #fff8f0;
+  background: radial-gradient(
+    circle at 50% 25%,
+    #5b1046 0%,
+    #2a0a3d 42%,
+    #110726 78%,
+    #070312 100%
+  );
+}
+
+.font-script {
+  font-family: 'Great Vibes', Georgia, 'Times New Roman', cursive;
+}
+
+/* Rose-Gold Shimmer Text */
+.text-rose-gold-shimmer {
+  background: linear-gradient(
+    90deg,
+    #ffd166 0%,
+    #ffb3c6 25%,
+    #fff5d6 50%,
+    #ff758f 75%,
+    #ffd166 100%
+  );
+  background-size: 200% auto;
+  color: transparent;
+  -webkit-background-clip: text;
+  background-clip: text;
+  animation: shimmer 5s linear infinite;
+}
+
+/* Glassmorphic Festive Card */
+.glass-card {
+  background: linear-gradient(
+    135deg,
+    rgba(64, 12, 54, 0.72) 0%,
+    rgba(25, 10, 52, 0.80) 100%
+  );
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 195, 210, 0.36);
+  box-shadow:
+    0 24px 60px rgba(0, 0, 0, 0.6),
+    inset 0 0 30px rgba(255, 117, 143, 0.14);
+}
